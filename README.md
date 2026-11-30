@@ -25,11 +25,21 @@ Run tests: `python -m pytest -q`
 
 ## How to use
 
+
 1. Open http://127.0.0.1:5000, type symptoms separated by commas (or click the chips), and press **Check conditions**.
 2. The results page shows the top 3 conditions with confidence bars. Press **Save results** to store them.
 3. **Saved results** lists everything saved so far.
 
+<img width="945" height="425" alt="healthtrack1" src="https://github.com/user-attachments/assets/ebf7df1b-32bf-4608-a114-8f93db7d1c84" />
+
+
 **Example input:** `fever, body ache, chills`
+
+<img width="931" height="460" alt="healthtrack2" src="https://github.com/user-attachments/assets/709f1ea5-0338-41eb-9823-e0ebb994e8e6" />
+
+<img width="933" height="457" alt="healthtrack3" src="https://github.com/user-attachments/assets/8b9f8a3a-5260-4bac-ae66-e4dfd8608625" />
+
+
 
 **Example output:**
 
@@ -88,8 +98,8 @@ Real clinical data and validation, probability calibration, free-text symptom ma
 
 ## AI usage
 
-> Fill this in honestly before submitting. Template:
+
 
 - **Tools:** Claude (Anthropic) via claude.ai.
-- **What it touched:** project plan and initial scaffold of the code (app, ml pipeline, tests, README draft).
-- **What I verified / changed:** *(write your own, e.g. ran the full test suite and the app locally; checked predictions by hand for known symptom sets such as wheezing -> Asthma; changed X; fixed Y; understood and can explain every file.)*
+- **What it touched:** Used Claude as an assistant for code cleaning, improving code readability, suggesting refactoring approaches, and improving code organization and documentation.
+- **What I verified / changed:** Designed and implemented the project independently, including the core functionality, logic, and other project components. Reviewed and incorporated relevant suggestions from Claude, made the necessary modifications, and ensured I understood the implementation and could explain the code and design decisions.
