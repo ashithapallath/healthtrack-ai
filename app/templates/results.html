@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Possible conditions</h1>
+  <p class="muted">Based on:
+    {% for s in symptoms %}<span class="tag">{{ s|pretty }}</span>{% endfor %}</p>
+</section>
+
+{% if unknown %}
+<div class="alert warn">We didn't recognise: <b>{{ unknown|map('pretty')|join(', ') }}</b>. They were ignored.</div>
+{% endif %}
+{% if saved %}
+<div class="alert ok" role="status">Results saved. <a href="{{ url_for('main.saved') }}">View saved results</a></div>
+{% endif %}
+
+<div class="results">
+  {% for p in predictions %}
+  <article class="result {{ 'top' if loop.first }}">
+    <div class="rank">{{ loop.index }}</div>
+    <div class="result-body">
+      <div class="result-title">
+        <h3>{{ p.condition }}</h3>
+        {% if loop.first %}<span class="badge">Most likely</span>{% endif %}
+      </div>
+      <div class="meter">
+        <div class="bar"><span style="width: {{ p.confidence }}%"></span></div>
+        <strong class="pct">{{ p.confidence }}%</strong>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<div class="actions">
+  {% if not saved %}
+  <form method="post" action="{{ url_for('main.save') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="symptoms" value="{{ symptoms|join(', ') }}">
+    <button type="submit" class="btn">Save results</button>
+  </form>
+  {% endif %}
+  <a class="btn secondary" href="{{ url_for('main.index') }}">New check</a>
+</div>
+{% endblock %}

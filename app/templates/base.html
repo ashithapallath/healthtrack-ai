@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HealthTrack AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="{{ url_for('main.index') }}">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+        HealthTrack <span>AI</span>
+      </a>
+      <nav>
+        <a href="{{ url_for('main.index') }}" class="{{ 'active' if request.endpoint in ('main.index','main.predict','main.save') }}">Check symptoms</a>
+        <a href="{{ url_for('main.saved') }}" class="{{ 'active' if request.endpoint == 'main.saved' }}">Saved results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">{% block content %}{% endblock %}</main>
+
+  <footer class="container">
+    <div class="disclaimer"><strong>Informational only, not medical advice.</strong>
+    Predictions come from a model trained on a synthetic dataset. Always consult a healthcare provider.</div>
+  </footer>
+</body>
+</html>

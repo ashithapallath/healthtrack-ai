@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Understand your symptoms <span class="grad">before you see a doctor</span></h1>
+  <p class="lead">Enter what you're feeling and get the most likely conditions with confidence scores.</p>
+</section>
+
+<section class="card">
+  {% if error %}<div class="alert error" role="alert">{{ error }}</div>{% endif %}
+
+  <form id="symptom-form" method="post" action="{{ url_for('main.predict') }}" novalidate>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label for="symptoms">Your symptoms</label>
+    <div class="input-row">
+      <input id="symptoms" name="symptoms" type="text" value="{{ value }}" maxlength="500"
+             placeholder="e.g. fever, cough, headache" autocomplete="off" autofocus>
+      <button type="submit" id="submit-btn" class="btn">Check conditions</button>
+    </div>
+    <p class="hint">Separate symptoms with commas, or pick from the list below.</p>
+  </form>
+
+  {% if known %}
+  <div class="chips-head">
+    <h2>Common symptoms</h2>
+    <button type="button" id="clear-btn" class="link-btn">Clear</button>
+  </div>
+  <div class="chips">
+    {% for s in known %}<button type="button" class="chip" data-symptom="{{ s|pretty }}">{{ s|pretty }}</button>{% endfor %}
+  </div>
+  {% endif %}
+</section>
+
+<ol class="steps">
+  <li><b>1</b><span>Enter symptoms</span></li>
+  <li><b>2</b><span>Model ranks conditions</span></li>
+  <li><b>3</b><span>Review &amp; save results</span></li>
+</ol>
+
+<script>
+  const input = document.getElementById("symptoms");
+  const chips = document.querySelectorAll(".chip");
+  const list = () => input.value.split(",").map(s => s.trim()).filter(Boolean);
+  function sync() {
+    const cur = list().map(s => s.toLowerCase());
+    chips.forEach(c => c.classList.toggle("selected", cur.includes(c.dataset.symptom.toLowerCase())));
+  }
+  chips.forEach(btn => btn.addEventListener("click", () => {
+    let cur = list();
+    const i = cur.findIndex(s => s.toLowerCase() === btn.dataset.symptom.toLowerCase());
+    if (i >= 0) cur.splice(i, 1); else cur.push(btn.dataset.symptom);
+    input.value = cur.join(", ");
+    sync();
+  }));
+  input.addEventListener("input", sync);
+  const clear = document.getElementById("clear-btn");
+  if (clear) clear.addEventListener("click", () => { input.value = ""; sync(); input.focus(); });
+  document.getElementById("symptom-form").addEventListener("submit", () => {
+    const b = document.getElementById("submit-btn"); b.textContent = "Analysing..."; b.classList.add("loading");
+  });
+  sync();
+</script>
+{% endblock %}

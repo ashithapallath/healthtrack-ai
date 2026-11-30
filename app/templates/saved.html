@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <h1>Saved results</h1>
+  <p class="muted">{{ results|length }} saved {{ 'check' if results|length == 1 else 'checks' }}</p>
+</section>
+
+{% if not results %}
+<div class="empty card">
+  <p class="muted">Nothing saved yet.</p>
+  <a class="btn" href="{{ url_for('main.index') }}">Run your first check</a>
+</div>
+{% endif %}
+
+<div class="saved-list">
+{% for r in results %}
+  <section class="card saved-card">
+    <div class="saved-meta"><span class="muted">#{{ r.id }}</span><span class="muted">{{ r.created_at.replace('T', ' ') }} UTC</span></div>
+    <p>{% for s in r.symptoms %}<span class="tag">{{ s|pretty }}</span>{% endfor %}</p>
+    <ul class="mini">
+      {% for p in r.predictions %}
+      <li><span>{{ p.condition }}</span>
+        <span class="mini-meter"><span class="bar sm"><span style="width: {{ p.confidence }}%"></span></span>{{ p.confidence }}%</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>
+{% endblock %}
