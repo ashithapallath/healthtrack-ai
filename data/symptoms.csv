@@ -1,0 +1,801 @@
+symptoms,condition
+cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|rash|runny_nose|sneezing|sore_throat|wheezing,Common Cold
+congestion|cough|mild_fever|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing,Common Cold
+congestion|cough|fatigue|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|diarrhea|fatigue|runny_nose|sneezing|sore_throat|wheezing,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sore_throat,Common Cold
+cough|fatigue|fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|fatigue|mild_fever|runny_nose|sore_throat,Common Cold
+blurred_vision|congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|mild_fever|sore_throat,Common Cold
+cough|fatigue|light_sensitivity|mild_fever|sneezing|vomiting,Common Cold
+congestion|cough|mild_fever|sneezing|sore_throat|stomach_pain,Common Cold
+cough|fatigue|mild_fever,Common Cold
+congestion|cough|diarrhea|high_fever|mild_fever|runny_nose|sore_throat,Common Cold
+congestion|cough|mild_fever|nosebleed|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat|stomach_pain,Common Cold
+cough|fatigue|sneezing|sore_throat,Common Cold
+chest_tightness|cold_hands|congestion|cough|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|sneezing|sore_throat,Common Cold
+cough|fatigue|mild_fever|runny_nose,Common Cold
+congestion|fatigue|mild_fever|sneezing,Common Cold
+congestion|cough|dehydration|mild_fever|runny_nose|sore_throat|stomach_pain,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat|vomiting,Common Cold
+congestion|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|lower_abdominal_pain|mild_fever|runny_nose|sneezing|watery_eyes,Common Cold
+chills|congestion|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+chills|congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+blurred_vision|fatigue|mild_fever|runny_nose|sore_throat|watery_eyes,Common Cold
+cough|dehydration|itchy_eyes|mild_fever|sneezing|sore_throat,Common Cold
+congestion|cough|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|mild_fever|runny_nose|shortness_of_breath|sneezing|sore_throat,Common Cold
+congestion|cough|dehydration|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|sore_throat,Common Cold
+cough|mild_fever|runny_nose|sore_throat,Common Cold
+congestion|fatigue|headache|mild_fever,Common Cold
+cough|mild_fever|nausea|runny_nose,Common Cold
+cough|fatigue|mild_fever|nausea|runny_nose|sneezing,Common Cold
+cough|mild_fever|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|painful_urination|runny_nose|sneezing,Common Cold
+congestion|fatigue|nosebleed|runny_nose|sneezing|sore_throat,Common Cold
+cough|fatigue|light_sensitivity|mild_fever|rash|sneezing,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|lower_abdominal_pain|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|mild_fever|runny_nose|sore_throat|vomiting,Common Cold
+cough|fatigue|mild_fever|runny_nose|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sore_throat,Common Cold
+cough|fatigue|runny_nose|sneezing|sore_throat,Common Cold
+fatigue|mild_fever|sneezing|sore_throat,Common Cold
+cough|fatigue|runny_nose|vomiting,Common Cold
+congestion|fatigue|itchy_eyes|mild_fever|sneezing|sore_throat|watery_eyes,Common Cold
+cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+chest_tightness|congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+cough|fatigue|sneezing|sore_throat,Common Cold
+congestion|cough|frequent_urination|mild_fever|sore_throat|stomach_pain,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|dizziness|fatigue|mild_fever|sneezing|sore_throat,Common Cold
+cough|high_fever|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+body_ache|chest_pain|congestion|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+cough|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+chills|congestion|fatigue|runny_nose|sneezing|sore_throat,Common Cold
+chest_pain|cough|fatigue|mild_fever|nausea|runny_nose|sneezing,Common Cold
+congestion|cough|fatigue|mild_fever|nosebleed|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|runny_nose|sneezing|sore_throat,Common Cold
+cough|mild_fever|runny_nose|sore_throat,Common Cold
+congestion|fatigue|high_fever|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|rash|runny_nose|sneezing|stomach_pain,Common Cold
+congestion|cough|fatigue|headache|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|itchy_eyes|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing|sore_throat,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing,Common Cold
+congestion|cough|fatigue|mild_fever|runny_nose|sneezing,Common Cold
+congestion|cough|fatigue|frequent_urination|runny_nose|sore_throat|watery_eyes,Common Cold
+cold_hands|congestion|cough|fatigue|fever|mild_fever|runny_nose|sneezing,Common Cold
+body_ache|chills|cough|fatigue|fever|headache|joint_pain|sore_throat,Influenza
+body_ache|chills|fatigue|fever|headache|runny_nose|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|joint_pain|shortness_of_breath,Influenza
+body_ache|chills|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|headache|itchy_eyes,Influenza
+chills|cough|fatigue|fever|headache|stomach_pain,Influenza
+body_ache|chills|cough|fatigue|headache|joint_pain|sore_throat,Influenza
+body_ache|chills|cough|fever|headache|sore_throat|vomiting,Influenza
+body_ache|chills|cough|headache|shortness_of_breath|sore_throat,Influenza
+body_ache|chills|diarrhea|fatigue|headache|sore_throat,Influenza
+body_ache|cough|dehydration|fatigue|fever|headache|stomach_pain,Influenza
+body_ache|chills|cough|fatigue|headache|sore_throat,Influenza
+fatigue|fever|headache|mild_fever,Influenza
+body_ache|chills|cough|dehydration|headache,Influenza
+body_ache|chills|fatigue|fever|headache|painful_urination,Influenza
+chills|cough|dehydration|fatigue|fever|sore_throat|stomach_pain,Influenza
+blurred_vision|body_ache|chills|cough|sore_throat,Influenza
+body_ache|chills|cloudy_urine|cough|fatigue|fever|pale_skin|sore_throat,Influenza
+chest_pain|chills|cough|headache,Influenza
+body_ache|chills|cold_hands|cough|fatigue|fever|shortness_of_breath,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fever|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|joint_pain,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sneezing|sore_throat,Influenza
+body_ache|chills|cough|fatigue|headache|joint_pain|sore_throat,Influenza
+body_ache|chills|cough|fatigue|headache|joint_pain|sore_throat|stomach_pain,Influenza
+body_ache|chills|cold_hands|cough|headache,Influenza
+body_ache|chills|cough|fatigue|headache|lower_abdominal_pain|sore_throat,Influenza
+body_ache|cough|fatigue|fever|headache,Influenza
+chills|fatigue|fever|headache|sore_throat,Influenza
+cloudy_urine|cough|fever,Influenza
+body_ache|chills|cold_hands|cough|fatigue|headache|nosebleed|sore_throat,Influenza
+body_ache|chills|fatigue|fever|headache|light_sensitivity|sneezing|sore_throat,Influenza
+body_ache|cough|fatigue|fever|headache|painful_urination|sore_throat,Influenza
+body_ache|chills|cold_hands|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|headache|sore_throat,Influenza
+body_ache|cough|fatigue|headache|sore_throat,Influenza
+chills|cough|headache,Influenza
+body_ache|chills|cough|fatigue|sore_throat,Influenza
+body_ache|chills|headache,Influenza
+body_ache|chills|fatigue|fever|headache|lower_abdominal_pain,Influenza
+body_ache|chills|cold_hands|cough|fatigue|fever|headache|shortness_of_breath,Influenza
+fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|joint_pain|sore_throat|watery_eyes,Influenza
+body_ache|cough|fatigue|fever|headache|runny_nose,Influenza
+body_ache|chills|cough|fatigue|fever|headache|high_fever|nosebleed|sore_throat,Influenza
+body_ache|chills|cough|fatigue|headache|sore_throat,Influenza
+body_ache|chest_tightness|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|itchy_eyes|sore_throat,Influenza
+body_ache|chills|fever|headache|pale_skin|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|light_sensitivity|sore_throat,Influenza
+chills|cloudy_urine|cough|fatigue|fever|headache|itchy_eyes|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+chills|dizziness|fever|headache|sore_throat,Influenza
+body_ache|chest_pain|chills|cough|fatigue|fever|headache|runny_nose|sore_throat,Influenza
+chills|cough|fever|headache|sore_throat,Influenza
+chills|cold_hands|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|cough|dehydration|fatigue|fever|headache,Influenza
+body_ache|cough|fatigue|fever|headache|sneezing|stomach_pain,Influenza
+chills|dehydration|fatigue|headache|lower_abdominal_pain|sore_throat,Influenza
+body_ache|chills|fatigue|fever|headache|shortness_of_breath|sore_throat,Influenza
+body_ache|cough|fatigue|fever|headache|sneezing|sore_throat,Influenza
+cough|fatigue|fever|headache|sore_throat|vomiting,Influenza
+body_ache|chills|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|cough|fever|headache|rash,Influenza
+body_ache|chills|cough|fatigue|headache|joint_pain|sore_throat,Influenza
+chills|cough|fever|headache|light_sensitivity|sore_throat,Influenza
+body_ache|cough|fatigue|headache|sore_throat,Influenza
+body_ache|chills|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|fatigue|fever|headache|sore_throat,Influenza
+chills|cough|fatigue|fever|headache|painful_urination|sore_throat,Influenza
+body_ache|cough|fatigue|fever|headache|sore_throat,Influenza
+body_ache|chills|fatigue|headache,Influenza
+chills|cough|fever|headache|sore_throat,Influenza
+chills|cough|fatigue|sore_throat,Influenza
+body_ache|chills|cloudy_urine|cough|fatigue|fever|headache|sore_throat,Influenza
+blurred_vision|dizziness|headache|light_sensitivity|nausea|nosebleed|vomiting,Migraine
+blurred_vision|dehydration|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|nausea|vomiting,Migraine
+congestion|dizziness|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|vomiting,Migraine
+blurred_vision|chills|dizziness|headache|light_sensitivity|nausea|nosebleed|vomiting,Migraine
+blurred_vision|dizziness|nausea,Migraine
+cold_hands|dizziness|headache|light_sensitivity|mild_fever|vomiting,Migraine
+dizziness|headache|light_sensitivity|nausea|sore_throat|vomiting,Migraine
+blurred_vision|dizziness|nausea|vomiting,Migraine
+dizziness|light_sensitivity|nausea|vomiting,Migraine
+light_sensitivity|nausea|vomiting,Migraine
+dizziness|light_sensitivity|nausea|vomiting,Migraine
+dizziness|headache|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|runny_nose|vomiting,Migraine
+blurred_vision|body_ache|diarrhea|dizziness|headache|vomiting,Migraine
+blurred_vision|dizziness|headache|nausea|nosebleed,Migraine
+dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|stomach_pain|vomiting,Migraine
+blurred_vision|headache|joint_pain|light_sensitivity|stomach_pain|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|lower_abdominal_pain|nausea,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|nosebleed|vomiting,Migraine
+dizziness|headache|light_sensitivity|nausea|nosebleed|sneezing|vomiting,Migraine
+blurred_vision|dizziness|light_sensitivity|nausea|sore_throat|watery_eyes,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting|watery_eyes,Migraine
+blurred_vision|dizziness|headache|vomiting,Migraine
+blurred_vision|dizziness|frequent_urination|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|cough|dizziness|light_sensitivity|nausea,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|headache|light_sensitivity|nausea,Migraine
+blurred_vision|body_ache|dizziness|headache|stomach_pain|vomiting,Migraine
+blurred_vision|dizziness|light_sensitivity|nausea,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|painful_urination|vomiting,Migraine
+fatigue|lower_abdominal_pain|nausea,Migraine
+blurred_vision|dizziness|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|joint_pain|light_sensitivity|nausea|sore_throat|vomiting,Migraine
+blurred_vision|chest_pain|headache|light_sensitivity,Migraine
+blurred_vision|congestion|dizziness|headache|itchy_eyes|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting|watery_eyes,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|mild_fever|nausea|vomiting,Migraine
+blurred_vision|congestion|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|high_fever|nausea|vomiting,Migraine
+blurred_vision|dizziness|vomiting,Migraine
+congestion|dizziness|fatigue|headache|nausea|vomiting,Migraine
+blurred_vision|chest_tightness|dizziness|headache|light_sensitivity|nausea,Migraine
+blurred_vision|headache|light_sensitivity|nausea|vomiting,Migraine
+dizziness|headache|high_fever|light_sensitivity|nausea|sore_throat|vomiting,Migraine
+dizziness|fever|headache|light_sensitivity|nausea|vomiting,Migraine
+congestion|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|nausea,Migraine
+blurred_vision|dizziness|fever|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|chest_tightness|dizziness|headache|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|headache|nausea|sore_throat|vomiting,Migraine
+blurred_vision|dizziness|frequent_urination|headache|light_sensitivity|wheezing,Migraine
+blurred_vision|headache|light_sensitivity,Migraine
+light_sensitivity|nausea,Migraine
+blurred_vision|headache|light_sensitivity|nausea|stomach_pain|watery_eyes,Migraine
+dizziness|high_fever|light_sensitivity|nausea|sneezing|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|pale_skin|runny_nose|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|headache|high_fever|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|congestion|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+dizziness|headache|light_sensitivity|nosebleed|vomiting,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|chest_tightness|congestion|dizziness|headache|nausea|vomiting,Migraine
+blurred_vision|congestion|dizziness|light_sensitivity,Migraine
+blurred_vision|headache|light_sensitivity|nausea|vomiting,Migraine
+dizziness|headache|high_fever|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|nausea|nosebleed|rash,Migraine
+blurred_vision|cough|nausea|vomiting|wheezing,Migraine
+blurred_vision|dizziness|headache|light_sensitivity|nausea|vomiting,Migraine
+blurred_vision|dizziness|frequent_urination|vomiting,Migraine
+blurred_vision|body_ache|headache|light_sensitivity|nausea|rash|vomiting,Migraine
+diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|frequent_urination|joint_pain|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|dizziness|fever|runny_nose|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|rash|stomach_pain|vomiting,Gastroenteritis
+diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+diarrhea|fever|nausea|sore_throat|stomach_pain|vomiting,Gastroenteritis
+congestion|dehydration|diarrhea|fever|nausea|sore_throat,Gastroenteritis
+dehydration|diarrhea|fever|painful_urination|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|lower_abdominal_pain|nausea|sore_throat|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|rash|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|high_fever|mild_fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+chest_pain|chills|diarrhea|nausea|vomiting,Gastroenteritis
+blurred_vision|dehydration|stomach_pain|vomiting,Gastroenteritis
+body_ache|diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|headache|nausea|vomiting,Gastroenteritis
+dehydration|fever|nausea|sneezing|stomach_pain|vomiting,Gastroenteritis
+chest_pain|cloudy_urine|dehydration|diarrhea|nausea|stomach_pain,Gastroenteritis
+dehydration|diarrhea|fever|mild_fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|itchy_eyes|nausea|sore_throat|stomach_pain,Gastroenteritis
+body_ache|dehydration|fever|nausea|vomiting,Gastroenteritis
+dehydration|fever|stomach_pain|vomiting,Gastroenteritis
+cloudy_urine|cough|dehydration|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|lower_abdominal_pain|nausea|pale_skin|stomach_pain,Gastroenteritis
+dizziness|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+blurred_vision|dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+diarrhea|nausea|vomiting|watery_eyes,Gastroenteritis
+dehydration|diarrhea|fever|nausea|rash|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fatigue|fever|nausea|sneezing,Gastroenteritis
+fever|nausea|shortness_of_breath|stomach_pain|vomiting,Gastroenteritis
+dehydration|fatigue|fever|nausea|sore_throat,Gastroenteritis
+dehydration|fever|headache|lower_abdominal_pain|nausea|stomach_pain,Gastroenteritis
+body_ache|dehydration|diarrhea|dizziness|fever|nausea|stomach_pain,Gastroenteritis
+dehydration|diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|sore_throat|stomach_pain|vomiting,Gastroenteritis
+dehydration|fever|nausea|vomiting|wheezing,Gastroenteritis
+chest_pain|dehydration|diarrhea|fever|nausea|pale_skin|stomach_pain,Gastroenteritis
+dehydration|fever|frequent_urination|stomach_pain|vomiting|watery_eyes,Gastroenteritis
+dehydration|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|light_sensitivity|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|lower_abdominal_pain|nausea|stomach_pain,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|frequent_urination|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|watery_eyes,Gastroenteritis
+dehydration|diarrhea|dizziness|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|painful_urination|runny_nose|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|joint_pain|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|shortness_of_breath|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|fever|stomach_pain|vomiting|wheezing,Gastroenteritis
+cold_hands|dehydration|fever|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|vomiting,Gastroenteritis
+dehydration|nausea|runny_nose|stomach_pain,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting|wheezing,Gastroenteritis
+cold_hands|cough|dehydration|diarrhea|nausea|stomach_pain,Gastroenteritis
+dehydration,Gastroenteritis
+dehydration|fever|itchy_eyes|nausea|rash|vomiting,Gastroenteritis
+dehydration|fever|nausea|nosebleed|sneezing|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|vomiting,Gastroenteritis
+dehydration|diarrhea|joint_pain,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+blurred_vision|dehydration|nausea|stomach_pain|vomiting,Gastroenteritis
+cloudy_urine|dehydration|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|frequent_urination|nausea|vomiting,Gastroenteritis
+blurred_vision|dehydration|diarrhea|fever|nausea|shortness_of_breath|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|vomiting,Gastroenteritis
+dehydration|diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|fever|nausea|stomach_pain|vomiting,Gastroenteritis
+dehydration|diarrhea|nausea|stomach_pain|vomiting,Gastroenteritis
+congestion|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+body_ache|congestion|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|joint_pain|pale_skin|runny_nose|watery_eyes,Allergic Rhinitis
+congestion|sneezing|watery_eyes,Allergic Rhinitis
+cough|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+chills|congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing|vomiting|watery_eyes,Allergic Rhinitis
+congestion|dehydration|runny_nose|sneezing|watery_eyes|wheezing,Allergic Rhinitis
+congestion|itchy_eyes|lower_abdominal_pain|pale_skin|runny_nose|sneezing,Allergic Rhinitis
+congestion|headache|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|dizziness|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|high_fever|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|runny_nose|sneezing,Allergic Rhinitis
+chills|congestion|itchy_eyes|runny_nose|sneezing|stomach_pain,Allergic Rhinitis
+cold_hands|congestion|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+congestion|itchy_eyes|lower_abdominal_pain|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+congestion|itchy_eyes|light_sensitivity|runny_nose|sneezing,Allergic Rhinitis
+congestion|headache|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+dehydration|headache|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+itchy_eyes|runny_nose|watery_eyes,Allergic Rhinitis
+itchy_eyes|sneezing,Allergic Rhinitis
+nosebleed|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose,Allergic Rhinitis
+congestion|itchy_eyes|pale_skin|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|rash|sneezing|watery_eyes,Allergic Rhinitis
+congestion|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+chest_tightness|congestion|itchy_eyes|light_sensitivity|runny_nose|watery_eyes,Allergic Rhinitis
+cold_hands|congestion|headache|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|sneezing,Allergic Rhinitis
+chills|congestion|high_fever|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing|stomach_pain,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|shortness_of_breath|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sore_throat|watery_eyes,Allergic Rhinitis
+congestion|headache|itchy_eyes|runny_nose|sneezing|wheezing,Allergic Rhinitis
+congestion|nausea|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|watery_eyes,Allergic Rhinitis
+frequent_urination|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+chest_tightness|congestion|frequent_urination|itchy_eyes|runny_nose,Allergic Rhinitis
+itchy_eyes|sneezing,Allergic Rhinitis
+congestion|runny_nose|sneezing,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing|wheezing,Allergic Rhinitis
+blurred_vision|congestion|itchy_eyes|runny_nose|sneezing|sore_throat|watery_eyes,Allergic Rhinitis
+chest_tightness|congestion|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+chills|runny_nose|sneezing,Allergic Rhinitis
+congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|dizziness|itchy_eyes|runny_nose|watery_eyes,Allergic Rhinitis
+congestion|dizziness|painful_urination|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+chest_pain|congestion|itchy_eyes|pale_skin|runny_nose|sneezing,Allergic Rhinitis
+congestion|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose,Allergic Rhinitis
+congestion|shortness_of_breath|sneezing|watery_eyes,Allergic Rhinitis
+blurred_vision|chest_tightness|congestion|itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+nausea|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+diarrhea|frequent_urination|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|diarrhea|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|high_fever|itchy_eyes|runny_nose|sneezing|watery_eyes|wheezing,Allergic Rhinitis
+congestion|dehydration|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+fatigue|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|dizziness|itchy_eyes|painful_urination|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|frequent_urination|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|nausea|runny_nose|watery_eyes|wheezing,Allergic Rhinitis
+congestion|itchy_eyes|rash|sneezing|watery_eyes|wheezing,Allergic Rhinitis
+chest_pain|congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+congestion|sneezing|watery_eyes,Allergic Rhinitis
+congestion|runny_nose|watery_eyes,Allergic Rhinitis
+congestion|dehydration|high_fever|runny_nose|sneezing,Allergic Rhinitis
+congestion|itchy_eyes|lower_abdominal_pain|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+congestion|itchy_eyes|sneezing|watery_eyes,Allergic Rhinitis
+itchy_eyes|runny_nose|sneezing,Allergic Rhinitis
+congestion|high_fever|itchy_eyes|runny_nose|sneezing|watery_eyes,Allergic Rhinitis
+chest_pain|cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+body_ache|cold_hands|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|fatigue|pale_skin,Anemia
+cloudy_urine|cold_hands|fatigue|headache|pale_skin,Anemia
+cold_hands|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+body_ache|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+fatigue|headache|itchy_eyes|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cloudy_urine|fatigue|headache|joint_pain|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache,Anemia
+dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|itchy_eyes|pale_skin,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|fatigue|headache|light_sensitivity,Anemia
+cold_hands|dizziness|fatigue|headache|light_sensitivity|pale_skin|shortness_of_breath,Anemia
+cold_hands|cough|fatigue|lower_abdominal_pain,Anemia
+cold_hands|dizziness|fatigue|headache|shortness_of_breath,Anemia
+cold_hands|fatigue|headache|nausea|shortness_of_breath|sore_throat,Anemia
+cold_hands|fatigue|headache,Anemia
+cloudy_urine|dizziness|fatigue|frequent_urination|pale_skin,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|sneezing,Anemia
+cold_hands|dizziness|shortness_of_breath,Anemia
+fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cloudy_urine|cold_hands|dizziness,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin,Anemia
+dizziness|fatigue|headache|pale_skin|shortness_of_breath|watery_eyes,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+dizziness|fatigue|headache|pale_skin|shortness_of_breath|watery_eyes,Anemia
+dizziness|fatigue|headache,Anemia
+fatigue|headache|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|high_fever|pale_skin|shortness_of_breath|wheezing,Anemia
+cold_hands|dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+blurred_vision|cold_hands|dizziness|fatigue|headache|light_sensitivity|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|watery_eyes,Anemia
+dizziness|headache|mild_fever|pale_skin|shortness_of_breath|sore_throat,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|headache|high_fever|pale_skin,Anemia
+dizziness|fatigue|headache|pale_skin|runny_nose|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|shortness_of_breath,Anemia
+cold_hands|diarrhea|dizziness|fatigue|headache|pale_skin,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath|sore_throat,Anemia
+dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|shortness_of_breath,Anemia
+dizziness|fatigue|headache|mild_fever|shortness_of_breath|watery_eyes,Anemia
+cold_hands|dehydration|dizziness|fatigue|headache|painful_urination|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|headache|shortness_of_breath|stomach_pain,Anemia
+cold_hands|dizziness|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|shortness_of_breath,Anemia
+chest_pain|cold_hands|dizziness|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|fever|headache|pale_skin|shortness_of_breath|sneezing,Anemia
+cold_hands|dizziness|headache|nosebleed|pale_skin|shortness_of_breath|sore_throat,Anemia
+dizziness|fatigue|headache|shortness_of_breath|watery_eyes,Anemia
+cold_hands|dizziness|fatigue|shortness_of_breath,Anemia
+dizziness|fatigue|headache|pale_skin,Anemia
+cold_hands|dizziness|fatigue|pale_skin|sneezing,Anemia
+cold_hands|fatigue|headache|pale_skin|shortness_of_breath|sore_throat,Anemia
+headache|shortness_of_breath,Anemia
+dizziness|fatigue|headache|itchy_eyes|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|light_sensitivity|pale_skin|vomiting,Anemia
+cold_hands|dizziness|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|rash|shortness_of_breath|wheezing,Anemia
+chest_tightness|cold_hands|fatigue|headache|shortness_of_breath,Anemia
+cold_hands|fatigue|fever|headache|shortness_of_breath,Anemia
+cold_hands|dizziness|shortness_of_breath,Anemia
+chest_tightness|cold_hands|dizziness|fatigue|painful_urination|pale_skin,Anemia
+cold_hands|fatigue|headache|shortness_of_breath,Anemia
+cold_hands|fatigue|nosebleed|wheezing,Anemia
+dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+chest_tightness|cold_hands|fatigue|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|shortness_of_breath,Anemia
+cold_hands|dizziness|headache|pale_skin|shortness_of_breath|wheezing,Anemia
+cold_hands|dizziness|fatigue|headache|pale_skin|shortness_of_breath,Anemia
+cold_hands|dizziness|pale_skin|shortness_of_breath,Anemia
+dizziness|fatigue|headache|lower_abdominal_pain|painful_urination|shortness_of_breath,Anemia
+headache|pale_skin|shortness_of_breath|vomiting,Anemia
+chest_tightness|cloudy_urine|cold_hands|fatigue|wheezing,Asthma
+chest_tightness|cough|fatigue|fever|runny_nose|shortness_of_breath,Asthma
+chills|fatigue|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|painful_urination|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|pale_skin|shortness_of_breath|wheezing,Asthma
+blurred_vision|chest_tightness|nosebleed|shortness_of_breath|wheezing,Asthma
+chest_tightness|cloudy_urine|cough|fatigue|light_sensitivity|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|dehydration|diarrhea|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|sneezing|wheezing,Asthma
+chest_tightness|cough|fatigue|mild_fever|shortness_of_breath|stomach_pain|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|lower_abdominal_pain|nosebleed|shortness_of_breath|wheezing,Asthma
+chest_tightness|fatigue|itchy_eyes|runny_nose|wheezing,Asthma
+chest_tightness|fatigue|light_sensitivity|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|wheezing,Asthma
+cough|wheezing,Asthma
+chest_tightness|fatigue|wheezing,Asthma
+cough|fatigue|shortness_of_breath|vomiting|wheezing,Asthma
+chest_tightness|cough|diarrhea|shortness_of_breath|vomiting|wheezing,Asthma
+chest_tightness|cough|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|shortness_of_breath|sore_throat|wheezing,Asthma
+chest_tightness|cough|fatigue|high_fever|itchy_eyes,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+cough|fatigue|shortness_of_breath|stomach_pain|wheezing,Asthma
+chest_tightness|fatigue,Asthma
+chest_tightness|congestion|cough|fatigue|frequent_urination|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|diarrhea|fatigue|rash|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+body_ache|chest_tightness|fatigue|wheezing,Asthma
+diarrhea|fatigue|sore_throat|wheezing,Asthma
+chest_tightness|cough|high_fever|shortness_of_breath|vomiting|wheezing,Asthma
+cough|fatigue|painful_urination|shortness_of_breath|wheezing,Asthma
+chest_tightness|fatigue|shortness_of_breath|wheezing,Asthma
+congestion|cough|shortness_of_breath|vomiting|wheezing,Asthma
+cough|fatigue|runny_nose|shortness_of_breath|watery_eyes|wheezing,Asthma
+chest_tightness|cough|painful_urination|shortness_of_breath,Asthma
+cough|fatigue|shortness_of_breath,Asthma
+cough|fatigue|high_fever|rash|shortness_of_breath,Asthma
+cough|fatigue|shortness_of_breath|wheezing,Asthma
+cough|fatigue|high_fever|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fever|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|light_sensitivity|shortness_of_breath,Asthma
+chest_tightness|cough|shortness_of_breath,Asthma
+chest_tightness|cough|fatigue|mild_fever|shortness_of_breath|wheezing,Asthma
+blurred_vision|chest_tightness|cloudy_urine|cough|fatigue|wheezing,Asthma
+chest_tightness|cloudy_urine|cough|fatigue|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|joint_pain|watery_eyes,Asthma
+chest_pain|chest_tightness|cough|fatigue|nosebleed|shortness_of_breath,Asthma
+chest_tightness|pale_skin|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|joint_pain|nausea|shortness_of_breath|wheezing,Asthma
+blurred_vision|chest_tightness|fatigue|shortness_of_breath,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+fatigue|painful_urination|shortness_of_breath,Asthma
+body_ache|fatigue|shortness_of_breath,Asthma
+chest_tightness|fatigue|frequent_urination|lower_abdominal_pain|shortness_of_breath|wheezing,Asthma
+chest_tightness|cloudy_urine|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|nausea|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|shortness_of_breath|wheezing,Asthma
+chest_tightness|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|fatigue,Asthma
+chest_tightness|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|itchy_eyes|stomach_pain|wheezing,Asthma
+chest_tightness|cough|shortness_of_breath,Asthma
+chest_tightness|cough|dizziness|fatigue|shortness_of_breath,Asthma
+chest_tightness|cough|fatigue|fever|painful_urination|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|shortness_of_breath|wheezing,Asthma
+chest_tightness|cough|fatigue|nosebleed|shortness_of_breath,Asthma
+chest_tightness|cold_hands|cough|frequent_urination|shortness_of_breath|wheezing,Asthma
+chest_tightness|dehydration|fatigue|shortness_of_breath|sore_throat,Asthma
+chest_tightness|lower_abdominal_pain|wheezing,Asthma
+chest_tightness|cough|diarrhea|fatigue|wheezing,Asthma
+cough|fatigue|nosebleed|shortness_of_breath|wheezing,Asthma
+cough|fatigue|shortness_of_breath|wheezing,Asthma
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination|vomiting,Urinary Tract Infection
+cloudy_urine|dehydration|diarrhea|fever|frequent_urination|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|itchy_eyes|lower_abdominal_pain|painful_urination|pale_skin,Urinary Tract Infection
+cloudy_urine|fever|rash,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination,Urinary Tract Infection
+cloudy_urine|cough|fever|lower_abdominal_pain|painful_urination|watery_eyes,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|sneezing,Urinary Tract Infection
+dizziness|fever|frequent_urination|lower_abdominal_pain|wheezing,Urinary Tract Infection
+cloudy_urine|frequent_urination|light_sensitivity|lower_abdominal_pain|painful_urination|wheezing,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|high_fever|lower_abdominal_pain,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination|sore_throat,Urinary Tract Infection
+cloudy_urine|frequent_urination|joint_pain|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+fever|lower_abdominal_pain|painful_urination|pale_skin,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+frequent_urination|itchy_eyes|joint_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+fever|frequent_urination|itchy_eyes|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|frequent_urination|painful_urination,Urinary Tract Infection
+fever|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|painful_urination,Urinary Tract Infection
+chest_pain|cloudy_urine|fatigue|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|light_sensitivity|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|light_sensitivity|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination|runny_nose,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+chest_tightness|frequent_urination|lower_abdominal_pain|nausea|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|nausea|painful_urination|shortness_of_breath,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+chills|cloudy_urine|diarrhea|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|painful_urination|vomiting,Urinary Tract Infection
+chills|cloudy_urine|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|dehydration|fever|frequent_urination|joint_pain|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination|stomach_pain,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+chest_tightness|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+frequent_urination|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain,Urinary Tract Infection
+cloudy_urine|dizziness|fever|frequent_urination|headache|lower_abdominal_pain,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination|runny_nose|sneezing,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain,Urinary Tract Infection
+cloudy_urine|frequent_urination|nosebleed|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|painful_urination,Urinary Tract Infection
+blurred_vision|cloudy_urine|lower_abdominal_pain,Urinary Tract Infection
+blurred_vision|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+fever|frequent_urination|itchy_eyes|painful_urination|vomiting,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination|pale_skin,Urinary Tract Infection
+cold_hands|fever|frequent_urination|light_sensitivity|painful_urination,Urinary Tract Infection
+lower_abdominal_pain|nausea|painful_urination,Urinary Tract Infection
+blurred_vision|fever|frequent_urination|painful_urination,Urinary Tract Infection
+cloudy_urine|dehydration|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+chest_tightness|cloudy_urine|fever|lower_abdominal_pain|painful_urination|pale_skin,Urinary Tract Infection
+fatigue|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+dehydration|frequent_urination|lower_abdominal_pain|shortness_of_breath,Urinary Tract Infection
+fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+blurred_vision|frequent_urination|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|lower_abdominal_pain|painful_urination|wheezing,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|diarrhea|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|cold_hands|fever|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+body_ache|chest_pain|fever|frequent_urination|lower_abdominal_pain|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|nausea|painful_urination,Urinary Tract Infection
+cloudy_urine|frequent_urination|painful_urination,Urinary Tract Infection
+cloudy_urine|frequent_urination|itchy_eyes|painful_urination,Urinary Tract Infection
+cloudy_urine|fever|frequent_urination|lower_abdominal_pain|painful_urination|rash,Urinary Tract Infection
+cloudy_urine|cough|fever|frequent_urination|painful_urination,Urinary Tract Infection
+body_ache|headache|high_fever|joint_pain|nausea|rash,Dengue
+congestion|dizziness|fatigue|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|high_fever|itchy_eyes|joint_pain,Dengue
+body_ache|fatigue|frequent_urination|headache|high_fever|joint_pain|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash|stomach_pain,Dengue
+body_ache|headache|high_fever|rash,Dengue
+high_fever|lower_abdominal_pain|rash,Dengue
+body_ache|fatigue|nausea|wheezing,Dengue
+fatigue|high_fever|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash|shortness_of_breath,Dengue
+dehydration|fatigue|headache|high_fever|joint_pain|nausea|rash|sneezing,Dengue
+body_ache|fatigue|headache|rash,Dengue
+body_ache|headache|high_fever|rash,Dengue
+fatigue|headache|high_fever|joint_pain|nausea|nosebleed,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea,Dengue
+body_ache|chest_tightness|fatigue|nausea|rash,Dengue
+headache|high_fever|nausea|rash,Dengue
+body_ache|headache|high_fever|joint_pain|nausea,Dengue
+body_ache|fever|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|headache|high_fever|joint_pain|mild_fever|rash,Dengue
+body_ache|dizziness|fatigue|headache|joint_pain|nausea|rash|sneezing,Dengue
+body_ache|chills|headache|high_fever|nausea,Dengue
+body_ache|chest_tightness|cold_hands|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|high_fever|joint_pain|nausea|rash|runny_nose,Dengue
+body_ache|dizziness|fatigue|headache|high_fever|joint_pain|nausea|stomach_pain,Dengue
+body_ache|fever|headache|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|dizziness|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+fatigue|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|high_fever|joint_pain|light_sensitivity|lower_abdominal_pain|rash,Dengue
+body_ache|fatigue|headache|high_fever|rash,Dengue
+congestion|fatigue|headache|high_fever|joint_pain|light_sensitivity|rash,Dengue
+body_ache|fatigue|fever|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash|vomiting,Dengue
+body_ache|headache|high_fever|joint_pain|nausea,Dengue
+blurred_vision|body_ache|congestion|fatigue|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|light_sensitivity|nausea,Dengue
+congestion|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|itchy_eyes|joint_pain|lower_abdominal_pain|nausea,Dengue
+body_ache|chest_tightness|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash|shortness_of_breath,Dengue
+body_ache|cough|high_fever|nausea|rash,Dengue
+body_ache|frequent_urination|high_fever|joint_pain|nausea|rash,Dengue
+headache|joint_pain|lower_abdominal_pain|nausea|rash,Dengue
+body_ache|cough|headache|high_fever|joint_pain|nausea|rash|vomiting,Dengue
+fatigue|high_fever|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash|runny_nose,Dengue
+body_ache|congestion|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|nausea,Dengue
+fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|joint_pain|nausea|rash|shortness_of_breath,Dengue
+body_ache|headache|high_fever|joint_pain|nausea|rash,Dengue
+blurred_vision|body_ache|chest_tightness|fatigue|headache|rash,Dengue
+body_ache|fatigue|high_fever|joint_pain|lower_abdominal_pain,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|high_fever|joint_pain|nausea|rash|runny_nose,Dengue
+body_ache|dizziness|fatigue|headache,Dengue
+fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+congestion|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|high_fever|nausea|rash|sneezing,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|light_sensitivity|nausea|rash|wheezing,Dengue
+body_ache|fatigue|high_fever|nausea|rash,Dengue
+body_ache|chest_tightness|fatigue|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|cloudy_urine|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+congestion|dizziness|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|nausea|rash,Dengue
+body_ache|fatigue|nausea|rash,Dengue
+body_ache|congestion|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|painful_urination|rash|sore_throat,Dengue
+body_ache|chest_pain|cold_hands|fatigue|headache|high_fever|joint_pain|rash,Dengue
+cold_hands|fatigue|headache|rash,Dengue
+body_ache|dizziness|headache|high_fever|joint_pain|mild_fever|nausea|rash,Dengue
+body_ache|fatigue|frequent_urination|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|congestion|dizziness|fatigue|headache|joint_pain|rash,Dengue
+body_ache|fatigue|headache|high_fever|lower_abdominal_pain|nausea,Dengue
+body_ache|dizziness|fatigue|high_fever|nausea|rash,Dengue
+fatigue|fever|headache|high_fever|joint_pain|nausea|rash,Dengue
+body_ache|fatigue|headache|high_fever|joint_pain|nausea|rash,Dengue
+blurred_vision|body_ache|fatigue|headache|joint_pain|nausea,Dengue
+blurred_vision|chest_pain|headache,Hypertension
+dizziness|headache|mild_fever|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|cloudy_urine|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|fatigue|light_sensitivity|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|cough|fatigue|headache|nosebleed|shortness_of_breath,Hypertension
+chest_pain|dizziness|headache|light_sensitivity|shortness_of_breath|stomach_pain,Hypertension
+blurred_vision|chest_pain|headache|nosebleed|pale_skin|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|headache|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|diarrhea|dizziness|headache|shortness_of_breath,Hypertension
+chest_pain|dizziness|nosebleed|shortness_of_breath,Hypertension
+cough|dizziness|nosebleed|shortness_of_breath|wheezing,Hypertension
+blurred_vision|chest_pain|dehydration|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|cough|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed,Hypertension
+dizziness|frequent_urination|headache|shortness_of_breath|vomiting,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath|stomach_pain,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath|sneezing,Hypertension
+chest_pain|dizziness|headache|nosebleed,Hypertension
+blurred_vision|chest_pain|dizziness|frequent_urination|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|nosebleed,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed,Hypertension
+blurred_vision|chest_pain|dizziness|frequent_urination|headache|nosebleed|shortness_of_breath,Hypertension
+chest_pain|cloudy_urine|dizziness|frequent_urination|nosebleed|shortness_of_breath,Hypertension
+chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dehydration|dizziness|headache|shortness_of_breath,Hypertension
+chest_pain|dizziness|headache|nosebleed|shortness_of_breath|sore_throat,Hypertension
+blurred_vision|chest_pain|dizziness|fever|rash|shortness_of_breath,Hypertension
+blurred_vision|body_ache|chest_pain|dizziness|headache|nosebleed|shortness_of_breath|sneezing,Hypertension
+blurred_vision|chest_pain|dizziness|shortness_of_breath|sneezing,Hypertension
+chest_pain|dizziness|nosebleed|shortness_of_breath|wheezing,Hypertension
+blurred_vision|chest_pain|chest_tightness|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|fever|frequent_urination|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|headache|nosebleed|shortness_of_breath|stomach_pain,Hypertension
+blurred_vision|chest_pain|headache|nosebleed,Hypertension
+cloudy_urine|shortness_of_breath,Hypertension
+blurred_vision|dehydration|headache|nosebleed|shortness_of_breath|stomach_pain,Hypertension
+chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|shortness_of_breath|watery_eyes,Hypertension
+blurred_vision|chest_pain|dizziness|frequent_urination|nosebleed,Hypertension
+chest_pain|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dehydration|diarrhea|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|lower_abdominal_pain|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|dizziness|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath|vomiting|wheezing,Hypertension
+blurred_vision|chest_pain|dehydration|dizziness|headache|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|frequent_urination|headache|nosebleed|shortness_of_breath|watery_eyes,Hypertension
+blurred_vision|chest_pain|nosebleed,Hypertension
+blurred_vision|chest_pain|dizziness|nosebleed|pale_skin|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|cloudy_urine|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|headache|nosebleed|rash|runny_nose|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|chills|dizziness|headache|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|nosebleed|shortness_of_breath,Hypertension
+chest_pain|dizziness|headache|nosebleed|shortness_of_breath|stomach_pain,Hypertension
+blurred_vision|chest_pain|dizziness|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|rash|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|headache|nosebleed,Hypertension
+blurred_vision|chest_pain|congestion|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+chest_pain|cough|dizziness|headache|nausea|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chills|dizziness|headache|nosebleed|shortness_of_breath|vomiting,Hypertension
+chest_pain|dizziness|headache|light_sensitivity|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed,Hypertension
+chest_pain|congestion|headache|rash|shortness_of_breath,Hypertension
+cough|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|shortness_of_breath,Hypertension
+blurred_vision|chest_pain|dizziness|headache|shortness_of_breath,Hypertension
+dizziness|headache|nosebleed,Hypertension
+blurred_vision|dizziness|headache|nausea,Hypertension
+blurred_vision|chest_pain|dizziness|headache|nosebleed|shortness_of_breath|watery_eyes,Hypertension
+blurred_vision|dizziness|headache|shortness_of_breath,Hypertension
